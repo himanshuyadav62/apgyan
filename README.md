@@ -9,6 +9,7 @@ Original books Acharya Prashant teaches from or recommends, with a legal copy of
 - **Page 1 · Free books:** `free-books.html` — Title | Author | Category | Language | Translator | Free link | Where he mentions it
 - **Page 2 · Paid books:** `paid-books.html` — Title | Author | Category | Price (INR) | Official buy link | Where he mentions it
 - **Page 3 · Unverified:** `unverified.html` — no confirmed official mention, or no verified legal link ("not found" written honestly)
+- **PDF Section:** `pdfs.html` + `pdfs/` — 31 downloaded public-domain book PDFs (scans + Gutenberg typesets), each validated; copyrighted books are links only, never copied
 
 Categories: Upanishads · Gita and Vedanta · Saints' literature · Buddhist and Taoist texts ·
 Western philosophy and literature · His own books · Others. **Core** = dedicated official
