@@ -28,6 +28,13 @@ course/book or monthly live-session scripture. Hindi/English editions preferred.
 - Prices are publisher/retailer list prices found Dec 2026; confirm at the link.
   "not found" = not verified, never invented.
 
+## Deploy (GitHub Pages)
+
+`.github/workflows/pages.yml` deploys the site (HTML + `pdfs/`) to GitHub Pages
+on every push to `main` — it goes live automatically once PR #1 merges
+(Repo → Settings → Pages → Source: GitHub Actions). Manual redeploy:
+Actions → "Deploy to GitHub Pages" → Run workflow.
+
 ## Open locally
 
 ```bash
